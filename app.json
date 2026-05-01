@@ -1,10 +1,10 @@
 {
-  "name": "Phoenix-MD",
+  "name": "Neon-AI",
   "version": "1.0.0",
   "description": "A Simple But Advanced WhatsApp Bot",
-  "logo": "https://i.imgur.com/T78fhJk.jpeg",
-  "keywords": ["whatsapp", "bot", "md", "multi-device", "Phoenix", "Phoenix-MD"],
-  "repository": "https://github.com/AbhishekSuresh2/Phoenix-MD-Bot",
+  "logo": "https://raw.githubusercontent.com/heroritik42/neon-bot-image/main/ChatGPT%20Image%20May%201%2C%202026%2C%2005_06_26%20PM%20(1).png",
+  "keywords": ["whatsapp", "bot", "md", "multi-device", "Neon", "Neon-AI"],
+  "repository": "https://github.com/heroritik42/Neon-Bot",
   "stack": "container",
 
   "env": {
@@ -38,7 +38,7 @@
     "SUDO": {
       "description": "Enter Sudo Numbers Comma Separated (e.g., 919074...,918157...)",
       "required": false,
-      "value": "919074692450,918157993101"
+      "value": "918987030205,917484899708"
     },
 
     "BOT_LANG": {
@@ -56,25 +56,25 @@
     "BOT_INFO": {
       "description": "Enter Bot Info (Format: BotName;OwnerName;Number;ImageUrl)",
       "required": false,
-      "value": "ᴘʜᴏᴇɴɪx-ᴍᴅ;ᴀʙʜɪꜱʜᴇᴋ ꜱᴜʀᴇꜱʜ;919074692450;https://i.ibb.co/tHWJrz3/IMG-20231128-WA0005.jpg"
+      "value": "ɴᴇᴏɴ-ᴀɪ;ʜᴇʀᴏ ʀɪᴛɪᴋ;918987030205;https://raw.githubusercontent.com/heroritik42/neon-bot-image/main/ChatGPT%20Image%20May%201%2C%202026%2C%2005_06_26%20PM%20(1).png"
     },
 
     "STICKER_DATA": {
       "description": "Enter Sticker Packname And Author (Format: Pack;Author)",
       "required": false,
-      "value": "🎯ᴘʜᴏᴇɴɪx-ᴍᴅ;ᴀʙʜɪꜱʜᴇᴋ ꜱᴜʀᴇꜱʜ🍀"
+      "value": "🎯ɴᴇᴏɴ-ᴀɪ;ʜᴇʀᴏ ʀɪᴛɪᴋ🍀"
     },
 
     "AUDIO_DATA": {
       "description": "Enter Audio Metadata (Format: Title;Artist;ThumbnailUrl)",
       "required": false,
-      "value": "Phoenix-MD;Abhishek Suresh;https://i.ibb.co/tHWJrz3/IMG-20231128-WA0005.jpg"
+      "value": "Neon-AI;Hero Ritik;https://raw.githubusercontent.com/heroritik42/neon-bot-image/main/ChatGPT%20Image%20May%201%2C%202026%2C%2005_06_26%20PM%20(1).png"
     },
 
     "ALIVE_DATA": {
       "description": "Enter Your Custom Alive Message And Image URL",
       "required": false,
-      "value": "👋 ʜᴇʏ &sender, ɪ ᴍ *ᴘʜᴏᴇɴɪx-ᴍᴅ ᴡʜᴀᴛꜱᴀᴘᴘ ʙᴏᴛ* ᴀʟɪᴠᴇ ɴᴏᴡ!\n\n📌 ᴛʏᴘᴇ *menu* ᴛᴏ ɢᴇᴛ ᴍʏ ᴄᴏᴍᴍᴀɴᴅ ʟɪꜱᴛ.\n\n*ᴘʟᴀᴛꜰᴏʀᴍ:* &platform\n*ʀᴜɴᴛɪᴍᴇ:* &runtime;https://i.ibb.co/tHWJrz3/IMG-20231128-WA0005.jpg"
+      "value": "👋 ʜᴇʏ &sender, ɪ ᴍ *ɴᴇᴏɴ ᴀɪ ᴡʜᴀᴛꜱᴀᴘᴘ ʙᴏᴛ* ᴀʟɪᴠᴇ ɴᴏᴡ!\n\n📌 ᴛʏᴘᴇ *menu* ᴛᴏ ɢᴇᴛ ᴍʏ ᴄᴏᴍᴍᴀɴᴅ ʟɪꜱᴛ.\n\n*ᴘʟᴀᴛꜰᴏʀᴍ:* &platform\n*ʀᴜɴᴛɪᴍᴇ:* &runtime;https://raw.githubusercontent.com/heroritik42/neon-bot-image/main/ChatGPT%20Image%20May%201%2C%202026%2C%2005_06_26%20PM%20(1).png"
     },
 
     "WELCOME_MSG": {
@@ -116,7 +116,7 @@
     "AUTO_CALL_REJECT_MSG": {
       "description": "Enter Your Custom Call Reject Message",
       "required": false,
-      "value": "*ᴀᴜᴛᴏᴍᴀᴛᴇᴅ ᴄᴀʟʟ ʙʟᴏᴄᴋɪɴɢ*\n\nꜱᴏʀʀʏ ᴄᴀʟʟꜱ ᴀʀᴇ ɴᴏᴛ ᴀʟʟᴏᴡᴇᴅ\n\nᴘʟᴇᴀꜱᴇ ꜱᴇɴᴅ ᴀ ᴛᴇxᴛ ᴍᴇꜱꜱᴀɢᴇ/ᴠᴏɪᴄᴇ ᴍᴇꜱꜱᴀɢᴇ\n\n> ᴘʜᴏᴇɴɪx-ᴍᴅ ᴡʜᴀᴛꜱᴀᴘᴘ ʙᴏᴛ"
+      "value": "*ᴀᴜᴛᴏᴍᴀᴛᴇᴅ ᴄᴀʟʟ ʙʟᴏᴄᴋɪɴɢ*\n\nꜱᴏʀʀʏ ᴄᴀʟʟꜱ ᴀʀᴇ ɴᴏᴛ ᴀʟʟᴏᴡᴇᴅ\n\nᴘʟᴇᴀꜱᴇ ꜱᴇɴᴅ ᴀ ᴛᴇxᴛ ᴍᴇꜱꜱᴀɢᴇ/ᴠᴏɪᴄᴇ ᴍᴇꜱꜱᴀɢᴇ\n\n> ɴᴇᴏɴ ᴀɪ ᴡʜᴀᴛꜱᴀᴘᴘ ʙᴏᴛ"
     },
 
     "AUTO_MSG_READ": {
