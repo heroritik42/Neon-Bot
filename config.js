@@ -18,9 +18,9 @@ module.exports = {
   //🤖 BOT CONFIGURATION
   SESSION_ID: process.env.SESSION_ID || '',
   STICKER_DATA: process.env.STICKER_DATA || '🎯ɴᴇᴏɴ-ᴀɪ;ʜᴇʀᴏ ʀɪᴛɪᴋ🍀',
-  ALIVE_DATA: process.env.ALIVE_DATA || '👋 ʜᴇʏ &sender, ɪ ᴍ *ɴᴇᴏɴ ᴀɪ ᴡʜᴀᴛꜱᴀᴘᴘ ʙᴏᴛ* ᴀʟɪᴠᴇ ɴᴏᴡ!\n\n📌 ᴛʏᴘᴇ *menu* ᴛᴏ ɢᴇᴛ ᴍʏ ᴄᴏᴍᴍᴀɴᴅ ʟɪꜱᴛ.\n\n*ᴘʟᴀᴛꜰᴏʀᴍ:* &platform\n*ʀᴜɴᴛɪᴍᴇ:* &runtime;https://raw.githubusercontent.com/heroritik42/neon-bot-image/main/ChatGPT%20Image%20May%201%2C%202026%2C%2005_06_26%20PM%20(1).png',
-  AUDIO_DATA: process.env.AUDIO_DATA || 'Neon-AI;Hero Ritik;https://raw.githubusercontent.com/heroritik42/neon-bot-image/main/ChatGPT%20Image%20May%201%2C%202026%2C%2005_06_26%20PM%20(1).png',
-  BOT_INFO: process.env.BOT_INFO || 'ɴᴇᴏɴ-ᴀɪ;ʜᴇʀᴏ ʀɪᴛɪᴋ;918987030205;https://raw.githubusercontent.com/heroritik42/neon-bot-image/main/ChatGPT%20Image%20May%201%2C%202026%2C%2005_06_26%20PM%20(1).png', 
+  ALIVE_DATA: process.env.ALIVE_DATA || '👋 ʜᴇʏ &sender, ɪ ᴍ *ɴᴇᴏɴ ᴀɪ ᴡʜᴀᴛꜱᴀᴘᴘ ʙᴏᴛ* ᴀʟɪᴠᴇ ɴᴏᴡ!\n\n📌 ᴛʏᴘᴇ *menu* ᴛᴏ ɢᴇᴛ ᴍʏ ᴄᴏᴍᴍᴀɴᴅ ʟɪꜱᴛ.\n\n*ᴘʟᴀᴛꜰᴏʀᴍ:* &platform\n*ʀᴜɴᴛɪᴍᴇ:* &runtime;https://files.catbox.moe/kh4wjs.png',
+  AUDIO_DATA: process.env.AUDIO_DATA || 'Neon-AI;Hero Ritik;https://files.catbox.moe/kh4wjs.png',
+  BOT_INFO: process.env.BOT_INFO || 'ɴᴇᴏɴ-ᴀɪ;ʜᴇʀᴏ ʀɪᴛɪᴋ;918987030205;https://files.catbox.moe/kh4wjs.png', 
   PREFIX: process.env.PREFIX || '.', //Type false to use without prerix
   MODE: process.env.MODE || 'private', //Type public to change bot mode to public
   SUDO: process.env.SUDO || '918987030205, 917484899708',
